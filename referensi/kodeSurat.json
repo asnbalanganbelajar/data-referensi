@@ -11600,8 +11600,8 @@
   },
   {
     "id": "klas_1658",
-    "kode": "500.7 PETERNAKAN",
-    "klasifikasi": null,
+    "kode": "500.7",
+    "klasifikasi": "PETERNAKAN",
     "aktif": true,
     "urutan": 1658
   },
@@ -12216,7 +12216,7 @@
   },
   {
     "id": "klas_1746",
-    "kode": "500,1",
+    "kode": "500.1",
     "klasifikasi": "ENERGI DAN SUMBER DAYA MINERAL",
     "aktif": true,
     "urutan": 1746
