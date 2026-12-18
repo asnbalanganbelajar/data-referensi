@@ -1,0 +1,38 @@
+[
+  {
+    "id": "gol_01",
+    "golongan": "III",
+    "aktif": true,
+    "urutan": 1
+  },
+  {
+    "id": "gol_02",
+    "golongan": "V",
+    "aktif": true,
+    "urutan": 2
+  },
+  {
+    "id": "gol_03",
+    "golongan": "VI",
+    "aktif": true,
+    "urutan": 3
+  },
+  {
+    "id": "gol_04",
+    "golongan": "VII",
+    "aktif": true,
+    "urutan": 4
+  },
+  {
+    "id": "gol_05",
+    "golongan": "VIII",
+    "aktif": true,
+    "urutan": 5
+  },
+  {
+    "id": "gol_06",
+    "golongan": "IX",
+    "aktif": true,
+    "urutan": 6
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "pend_01",
+    "nama": "SD",
+    "aktif": true,
+    "urutan": 1
+  },
+  {
+    "id": "pend_02",
+    "nama": "MI",
+    "aktif": true,
+    "urutan": 2
+  },
+  {
+    "id": "pend_03",
+    "nama": "Paket A",
+    "aktif": true,
+    "urutan": 3
+  },
+  {
+    "id": "pend_04",
+    "nama": "SMP",
+    "aktif": true,
+    "urutan": 4
+  },
+  {
+    "id": "pend_05",
+    "nama": "MTs",
+    "aktif": true,
+    "urutan": 5
+  },
+  {
+    "id": "pend_06",
+    "nama": "Paket B",
+    "aktif": true,
+    "urutan": 6
+  },
+  {
+    "id": "pend_07",
+    "nama": "SMA",
+    "aktif": true,
+    "urutan": 7
+  },
+  {
+    "id": "pend_08",
+    "nama": "SMK",
+    "aktif": true,
+    "urutan": 8
+  },
+  {
+    "id": "pend_09",
+    "nama": "MA",
+    "aktif": true,
+    "urutan": 9
+  },
+  {
+    "id": "pend_10",
+    "nama": "Paket C",
+    "aktif": true,
+    "urutan": 10
+  },
+  {
+    "id": "pend_11",
+    "nama": "D-1",
+    "aktif": true,
+    "urutan": 11
+  },
+  {
+    "id": "pend_12",
+    "nama": "D-2",
+    "aktif": true,
+    "urutan": 12
+  },
+  {
+    "id": "pend_13",
+    "nama": "D-3",
+    "aktif": true,
+    "urutan": 13
+  },
+  {
+    "id": "pend_14",
+    "nama": "D-4",
+    "aktif": true,
+    "urutan": 14
+  },
+  {
+    "id": "pend_15",
+    "nama": "S-1",
+    "aktif": true,
+    "urutan": 15
+  },
+  {
+    "id": "pend_16",
+    "nama": "S-2",
+    "aktif": true,
+    "urutan": 16
+  },
+  {
+    "id": "pend_17",
+    "nama": "S-3",
+    "aktif": true,
+    "urutan": 17
+  },
+  {
+    "id": "pend_18",
+    "nama": "Spesialis",
+    "aktif": true,
+    "urutan": 18
+  },
+  {
+    "id": "pend_19",
+    "nama": "Subspesialis",
+    "aktif": true,
+    "urutan": 19
+  },
+  {
+    "id": "pend_20",
+    "nama": "Profesi",
+    "aktif": true,
+    "urutan": 20
+  },
+  {
+    "id": "pend_21",
+    "nama": "Kompetensi",
+    "aktif": true,
+    "urutan": 21
+  }
+]

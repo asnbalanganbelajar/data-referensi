@@ -1,0 +1,794 @@
+[
+  {
+    "id": "struktural_01",
+    "nama": "Sekretaris Daerah",
+    "aktif": true,
+    "urutan": 1
+  },
+  {
+    "id": "struktural_02",
+    "nama": "Sekretaris DPRD",
+    "aktif": true,
+    "urutan": 2
+  },
+  {
+    "id": "struktural_03",
+    "nama": "Asisten Administrasi Umum",
+    "aktif": true,
+    "urutan": 3
+  },
+  {
+    "id": "struktural_04",
+    "nama": "Asisten Pemerintahan dan Kesejahteraan Rakyat",
+    "aktif": true,
+    "urutan": 4
+  },
+  {
+    "id": "struktural_05",
+    "nama": "Asisten Perekonomian dan Pembangunan",
+    "aktif": true,
+    "urutan": 5
+  },
+  {
+    "id": "struktural_06",
+    "nama": "Staf Ahli Bidang Kemasyarakatan dan Sumber Daya Manusia",
+    "aktif": true,
+    "urutan": 6
+  },
+  {
+    "id": "struktural_07",
+    "nama": "Staf Ahli Bidang Pembangunan, Ekonomi, dan Keuangan",
+    "aktif": true,
+    "urutan": 7
+  },
+  {
+    "id": "struktural_08",
+    "nama": "Staf Ahli Bidang Pemerintahan, Hukum, dan Politik",
+    "aktif": true,
+    "urutan": 8
+  },
+  {
+    "id": "struktural_09",
+    "nama": "Inspektur",
+    "aktif": true,
+    "urutan": 9
+  },
+  {
+    "id": "struktural_10",
+    "nama": "Kepala Badan",
+    "aktif": true,
+    "urutan": 10
+  },
+  {
+    "id": "struktural_11",
+    "nama": "Kepala Dinas",
+    "aktif": true,
+    "urutan": 11
+  },
+  {
+    "id": "struktural_12",
+    "nama": "Kepala Satuan",
+    "aktif": true,
+    "urutan": 12
+  },
+  {
+    "id": "struktural_13",
+    "nama": "Camat",
+    "aktif": true,
+    "urutan": 13
+  },
+  {
+    "id": "struktural_14",
+    "nama": "Lurah",
+    "aktif": true,
+    "urutan": 14
+  },
+  {
+    "id": "struktural_15",
+    "nama": "Kepala UPT",
+    "aktif": true,
+    "urutan": 15
+  },
+  {
+    "id": "struktural_16",
+    "nama": "Sekretaris Badan",
+    "aktif": true,
+    "urutan": 16
+  },
+  {
+    "id": "struktural_17",
+    "nama": "Sekretaris Dinas",
+    "aktif": true,
+    "urutan": 17
+  },
+  {
+    "id": "struktural_18",
+    "nama": "Sekretaris Kecamatan",
+    "aktif": true,
+    "urutan": 18
+  },
+  {
+    "id": "struktural_19",
+    "nama": "Sekretaris Kelurahan",
+    "aktif": true,
+    "urutan": 19
+  },
+  {
+    "id": "struktural_20",
+    "nama": "Inspektur Pembantu Investigasi, Reformasi Birokrasi, dan Koordinator Pencegahan Tindakan Pidana Korupsi",
+    "aktif": true,
+    "urutan": 20
+  },
+  {
+    "id": "struktural_21",
+    "nama": "Inspektur Pembantu Wilayah I",
+    "aktif": true,
+    "urutan": 21
+  },
+  {
+    "id": "struktural_22",
+    "nama": "Inspektur Pembantu Wilayah II",
+    "aktif": true,
+    "urutan": 22
+  },
+  {
+    "id": "struktural_23",
+    "nama": "Inspektur Pembantu Wilayah III",
+    "aktif": true,
+    "urutan": 23
+  },
+  {
+    "id": "struktural_24",
+    "nama": "Kepala Bagian Administrasi Umum dan Keuangan",
+    "aktif": true,
+    "urutan": 24
+  },
+  {
+    "id": "struktural_25",
+    "nama": "Kepala Bagian Fasilitasi Penganggaran dan Pengawasan",
+    "aktif": true,
+    "urutan": 25
+  },
+  {
+    "id": "struktural_26",
+    "nama": "Kepala Bagian Hukum",
+    "aktif": true,
+    "urutan": 26
+  },
+  {
+    "id": "struktural_27",
+    "nama": "Kepala Bagian Kesejahteraan Rakyat",
+    "aktif": true,
+    "urutan": 27
+  },
+  {
+    "id": "struktural_28",
+    "nama": "Kepala Bagian Organisasi",
+    "aktif": true,
+    "urutan": 28
+  },
+  {
+    "id": "struktural_29",
+    "nama": "Kepala Bagian Pemerintahan",
+    "aktif": true,
+    "urutan": 29
+  },
+  {
+    "id": "struktural_30",
+    "nama": "Kepala Bagian Pengadaan Barang dan Jasa",
+    "aktif": true,
+    "urutan": 30
+  },
+  {
+    "id": "struktural_31",
+    "nama": "Kepala Bagian Perekonomian dan Sumber Daya Alam",
+    "aktif": true,
+    "urutan": 31
+  },
+  {
+    "id": "struktural_32",
+    "nama": "Kepala Bagian Persidangan dan Perundang-Undangan",
+    "aktif": true,
+    "urutan": 32
+  },
+  {
+    "id": "struktural_33",
+    "nama": "Kepala Bagian Protokol dan Komunikasi Pimpinan",
+    "aktif": true,
+    "urutan": 33
+  },
+  {
+    "id": "struktural_34",
+    "nama": "Kepala Bagian Umum",
+    "aktif": true,
+    "urutan": 34
+  },
+  {
+    "id": "struktural_35",
+    "nama": "Kepala Bidang Akuntansi dan Pertanggungjawaban",
+    "aktif": true,
+    "urutan": 35
+  },
+  {
+    "id": "struktural_36",
+    "nama": "Kepala Bidang Anggaran",
+    "aktif": true,
+    "urutan": 36
+  },
+  {
+    "id": "struktural_37",
+    "nama": "Kepala Bidang Bina Marga",
+    "aktif": true,
+    "urutan": 37
+  },
+  {
+    "id": "struktural_38",
+    "nama": "Kepala Bidang Bina Pemerintah Desa",
+    "aktif": true,
+    "urutan": 38
+  },
+  {
+    "id": "struktural_39",
+    "nama": "Kepala Bidang Cipta Karya",
+    "aktif": true,
+    "urutan": 39
+  },
+  {
+    "id": "struktural_40",
+    "nama": "Kepala Bidang Ideologi, Wawasan Kebangsaan dan Ketahanan Ekonomi, Sosial Budaya, dan Agama",
+    "aktif": true,
+    "urutan": 40
+  },
+  {
+    "id": "struktural_41",
+    "nama": "Kepala Bidang Jasa Konstruksi dan Peralatan",
+    "aktif": true,
+    "urutan": 41
+  },
+  {
+    "id": "struktural_42",
+    "nama": "Kepala Bidang Kedaruratan dan Logistik",
+    "aktif": true,
+    "urutan": 42
+  },
+  {
+    "id": "struktural_43",
+    "nama": "Kepala Bidang Kelembagaan dan Sarana Prasarana",
+    "aktif": true,
+    "urutan": 43
+  },
+  {
+    "id": "struktural_44",
+    "nama": "Kepala Bidang Kemetrologian dan Stabilitas Harga",
+    "aktif": true,
+    "urutan": 44
+  },
+  {
+    "id": "struktural_45",
+    "nama": "Kepala Bidang Keperawatan dan Kebidanan",
+    "aktif": true,
+    "urutan": 45
+  },
+  {
+    "id": "struktural_46",
+    "nama": "Kepala Bidang Kesehatan Masyarakat",
+    "aktif": true,
+    "urutan": 46
+  },
+  {
+    "id": "struktural_47",
+    "nama": "Kepala Bidang Ketahanan Pangan",
+    "aktif": true,
+    "urutan": 47
+  },
+  {
+    "id": "struktural_48",
+    "nama": "Kepala Bidang Ketertiban Umum dan Ketenteraman Masyarakat",
+    "aktif": true,
+    "urutan": 48
+  },
+  {
+    "id": "struktural_49",
+    "nama": "Kepala Bidang Kewaspadaan Nasional dan Penanganan Konflik",
+    "aktif": true,
+    "urutan": 49
+  },
+  {
+    "id": "struktural_50",
+    "nama": "Kepala Bidang Koordinasi dan Sinkronisasi Perencanaan Ekonomi dan Infrastruktur",
+    "aktif": true,
+    "urutan": 50
+  },
+  {
+    "id": "struktural_51",
+    "nama": "Kepala Bidang Koordinasi dan Sinkronisasi Perencanaan Pemerintahan dan Pembangunan Manusia",
+    "aktif": true,
+    "urutan": 51
+  },
+  {
+    "id": "struktural_52",
+    "nama": "Kepala Bidang Koperasi",
+    "aktif": true,
+    "urutan": 52
+  },
+  {
+    "id": "struktural_53",
+    "nama": "Kepala Bidang Lalu Lintas dan Angkutan",
+    "aktif": true,
+    "urutan": 53
+  },
+  {
+    "id": "struktural_54",
+    "nama": "Kepala Bidang Layanan, Pendataan, dan Penetapan",
+    "aktif": true,
+    "urutan": 54
+  },
+  {
+    "id": "struktural_55",
+    "nama": "Kepala Bidang Mutasi, Promosi, dan Kinerja",
+    "aktif": true,
+    "urutan": 55
+  },
+  {
+    "id": "struktural_56",
+    "nama": "Kepala Bidang Pelayanan dan Sumber Daya Kesehatan",
+    "aktif": true,
+    "urutan": 56
+  },
+  {
+    "id": "struktural_57",
+    "nama": "Kepala Bidang Pelayanan Medik dan Penunjang Medik",
+    "aktif": true,
+    "urutan": 57
+  },
+  {
+    "id": "struktural_58",
+    "nama": "Kepala Bidang Pelayanan Non Medik",
+    "aktif": true,
+    "urutan": 58
+  },
+  {
+    "id": "struktural_59",
+    "nama": "Kepala Bidang Pelayanan Pencatatan Sipil",
+    "aktif": true,
+    "urutan": 59
+  },
+  {
+    "id": "struktural_60",
+    "nama": "Kepala Bidang Pelayanan Pendaftaran Penduduk",
+    "aktif": true,
+    "urutan": 60
+  },
+  {
+    "id": "struktural_61",
+    "nama": "Kepala Bidang Pemasaran, Pengembangan Sumber Daya Pariwisata, dan Ekonomi Kreatif",
+    "aktif": true,
+    "urutan": 61
+  },
+  {
+    "id": "struktural_62",
+    "nama": "Kepala Bidang Pembangunan dan Aset Desa",
+    "aktif": true,
+    "urutan": 62
+  },
+  {
+    "id": "struktural_63",
+    "nama": "Kepala Bidang Pemberdayaan Kelembagaan Masyarakat dan Ekonomi Desa",
+    "aktif": true,
+    "urutan": 63
+  },
+  {
+    "id": "struktural_64",
+    "nama": "Kepala Bidang Pemberdayaan Sosial",
+    "aktif": true,
+    "urutan": 64
+  },
+  {
+    "id": "struktural_65",
+    "nama": "Kepala Bidang Pembinaan Pendidikan Anak Usia Dini dan Pendidikan Non Formal",
+    "aktif": true,
+    "urutan": 65
+  },
+  {
+    "id": "struktural_66",
+    "nama": "Kepala Bidang Pembinaan Pendidikan Dasar",
+    "aktif": true,
+    "urutan": 66
+  },
+  {
+    "id": "struktural_67",
+    "nama": "Kepala Bidang Pembinaan Perpustakaan, Pelestarian Koleksi Nasional, dan Naskah Kuno",
+    "aktif": true,
+    "urutan": 67
+  },
+  {
+    "id": "struktural_68",
+    "nama": "Kepala Bidang Penaatan Lingkungan Hidup",
+    "aktif": true,
+    "urutan": 68
+  },
+  {
+    "id": "struktural_69",
+    "nama": "Kepala Bidang Penagihan dan Pelaporan",
+    "aktif": true,
+    "urutan": 69
+  },
+  {
+    "id": "struktural_70",
+    "nama": "Kepala Bidang Penataan Ruang",
+    "aktif": true,
+    "urutan": 70
+  },
+  {
+    "id": "struktural_71",
+    "nama": "Kepala Bidang Pencegahan dan Kesiapsiagaan",
+    "aktif": true,
+    "urutan": 71
+  },
+  {
+    "id": "struktural_72",
+    "nama": "Kepala Bidang Pencegahan dan Pengendalian Penyakit",
+    "aktif": true,
+    "urutan": 72
+  },
+  {
+    "id": "struktural_73",
+    "nama": "Kepala Bidang Penegakan Perundang-Undangan Daerah",
+    "aktif": true,
+    "urutan": 73
+  },
+  {
+    "id": "struktural_74",
+    "nama": "Kepala Bidang Pengadaan, Pemberhentian, dan Informasi Kepegawaian",
+    "aktif": true,
+    "urutan": 74
+  },
+  {
+    "id": "struktural_75",
+    "nama": "Kepala Bidang Pengelolaan Aplikasi Informatika",
+    "aktif": true,
+    "urutan": 75
+  },
+  {
+    "id": "struktural_76",
+    "nama": "Kepala Bidang Pengelolaan Barang Milik Daerah",
+    "aktif": true,
+    "urutan": 76
+  },
+  {
+    "id": "struktural_77",
+    "nama": "Kepala Bidang Pengelolaan dan Perizinan Penggunaan Arsip",
+    "aktif": true,
+    "urutan": 77
+  },
+  {
+    "id": "struktural_78",
+    "nama": "Kepala Bidang Pengelolaan Informasi Administrasi Kependudukan dan Pemanfaatan Data",
+    "aktif": true,
+    "urutan": 78
+  },
+  {
+    "id": "struktural_79",
+    "nama": "Kepala Bidang Pengelolaan Informasi dan Komunikasi Publik",
+    "aktif": true,
+    "urutan": 79
+  },
+  {
+    "id": "struktural_80",
+    "nama": "Kepala Bidang Pengelolaan Persampahan",
+    "aktif": true,
+    "urutan": 80
+  },
+  {
+    "id": "struktural_81",
+    "nama": "Kepala Bidang Pengembangan Kapasitas Daya Saing Keolahragaan",
+    "aktif": true,
+    "urutan": 81
+  },
+  {
+    "id": "struktural_82",
+    "nama": "Kepala Bidang Pengembangan Kapasitas Daya Saing Kepemudaan dan Kepramukaan",
+    "aktif": true,
+    "urutan": 82
+  },
+  {
+    "id": "struktural_83",
+    "nama": "Kepala Bidang Pengembangan Perdagangan",
+    "aktif": true,
+    "urutan": 83
+  },
+  {
+    "id": "struktural_84",
+    "nama": "Kepala Bidang Pengembangan Sumber Daya Manusia",
+    "aktif": true,
+    "urutan": 84
+  },
+  {
+    "id": "struktural_85",
+    "nama": "Kepala Bidang Pengendalian Pencemaran, Pengelolaan Limbah, dan Kerusakan Lingkungan Hidup",
+    "aktif": true,
+    "urutan": 85
+  },
+  {
+    "id": "struktural_86",
+    "nama": "Kepala Bidang Pengendalian Penduduk dan Keluarga Berencana",
+    "aktif": true,
+    "urutan": 86
+  },
+  {
+    "id": "struktural_87",
+    "nama": "Kepala Bidang Peningkatan Daya Tarik Destinasi Pariwisata",
+    "aktif": true,
+    "urutan": 87
+  },
+  {
+    "id": "struktural_88",
+    "nama": "Kepala Bidang Penyediaan, Pengembangan Prasarana, dan Penyuluhan Pertanian",
+    "aktif": true,
+    "urutan": 88
+  },
+  {
+    "id": "struktural_89",
+    "nama": "Kepala Bidang Perbendaharaan",
+    "aktif": true,
+    "urutan": 89
+  },
+  {
+    "id": "struktural_90",
+    "nama": "Kepala Bidang Perencanaan dan Penempatan Tenaga Kerja",
+    "aktif": true,
+    "urutan": 90
+  },
+  {
+    "id": "struktural_91",
+    "nama": "Kepala Bidang Perencanaan, Pengendalian, dan Evaluasi Pembangunan Daerah",
+    "aktif": true,
+    "urutan": 91
+  },
+  {
+    "id": "struktural_92",
+    "nama": "Kepala Bidang Perikanan",
+    "aktif": true,
+    "urutan": 92
+  },
+  {
+    "id": "struktural_93",
+    "nama": "Kepala Bidang Perindustrian",
+    "aktif": true,
+    "urutan": 93
+  },
+  {
+    "id": "struktural_94",
+    "nama": "Kepala Bidang Perkebunan",
+    "aktif": true,
+    "urutan": 94
+  },
+  {
+    "id": "struktural_95",
+    "nama": "Kepala Bidang Perlindungan dan Jaminan Sosial",
+    "aktif": true,
+    "urutan": 95
+  },
+  {
+    "id": "struktural_96",
+    "nama": "Kepala Bidang Perlindungan dan Penyelamatan Arsip",
+    "aktif": true,
+    "urutan": 96
+  },
+  {
+    "id": "struktural_97",
+    "nama": "Kepala Bidang Perlindungan Masyarakat",
+    "aktif": true,
+    "urutan": 97
+  },
+  {
+    "id": "struktural_98",
+    "nama": "Kepala Bidang Pertanahan",
+    "aktif": true,
+    "urutan": 98
+  },
+  {
+    "id": "struktural_99",
+    "nama": "Kepala Bidang Perumahan Rakyat dan Kawasan Permukiman",
+    "aktif": true,
+    "urutan": 99
+  },
+  {
+    "id": "struktural_100",
+    "nama": "Kepala Bidang Peternakan",
+    "aktif": true,
+    "urutan": 100
+  },
+  {
+    "id": "struktural_101",
+    "nama": "Kepala Bidang Politik Dalam Negeri dan Organisasi Kemasyarakatan",
+    "aktif": true,
+    "urutan": 101
+  },
+  {
+    "id": "struktural_102",
+    "nama": "Kepala Bidang Prasarana dan Keselamatan",
+    "aktif": true,
+    "urutan": 102
+  },
+  {
+    "id": "struktural_103",
+    "nama": "Kepala Bidang Rehabilitasi dan Rekonstruksi",
+    "aktif": true,
+    "urutan": 103
+  },
+  {
+    "id": "struktural_104",
+    "nama": "Kepala Bidang Rehabilitasi Sosial",
+    "aktif": true,
+    "urutan": 104
+  },
+  {
+    "id": "struktural_105",
+    "nama": "Kepala Bidang Riset dan Inovasi Daerah",
+    "aktif": true,
+    "urutan": 105
+  },
+  {
+    "id": "struktural_106",
+    "nama": "Kepala Bidang Statistik dan Persandian",
+    "aktif": true,
+    "urutan": 106
+  },
+  {
+    "id": "struktural_107",
+    "nama": "Kepala Bidang Sumber Daya Air",
+    "aktif": true,
+    "urutan": 107
+  },
+  {
+    "id": "struktural_108",
+    "nama": "Kepala Bidang Sumber Daya Aparatur",
+    "aktif": true,
+    "urutan": 108
+  },
+  {
+    "id": "struktural_109",
+    "nama": "Kepala Bidang Tanaman Pangan dan Hortikultura",
+    "aktif": true,
+    "urutan": 109
+  },
+  {
+    "id": "struktural_110",
+    "nama": "Kepala Bidang Tata Lingkungan Hidup",
+    "aktif": true,
+    "urutan": 110
+  },
+  {
+    "id": "struktural_111",
+    "nama": "Kepala Bidang Transmigrasi",
+    "aktif": true,
+    "urutan": 111
+  },
+  {
+    "id": "struktural_112",
+    "nama": "Kepala Bidang Usaha Kecil dan Menengah",
+    "aktif": true,
+    "urutan": 112
+  },
+  {
+    "id": "struktural_113",
+    "nama": "Kepala Seksi Keperawatan dan Kebidanan Intensif, Darurat, dan Rawat Inap",
+    "aktif": true,
+    "urutan": 113
+  },
+  {
+    "id": "struktural_114",
+    "nama": "Kepala Seksi Keperawatan dan Kebidanan Rawat Jalan",
+    "aktif": true,
+    "urutan": 114
+  },
+  {
+    "id": "struktural_115",
+    "nama": "Kepala Seksi Ketentraman dan Ketertiban Umum",
+    "aktif": true,
+    "urutan": 115
+  },
+  {
+    "id": "struktural_116",
+    "nama": "Kepala Seksi Mutu dan Sumber Daya Pelayanan Non Medik",
+    "aktif": true,
+    "urutan": 116
+  },
+  {
+    "id": "struktural_117",
+    "nama": "Kepala Seksi Pelayanan dan Kesejahteraan Sosial",
+    "aktif": true,
+    "urutan": 117
+  },
+  {
+    "id": "struktural_118",
+    "nama": "Kepala Seksi Pelayanan Medik",
+    "aktif": true,
+    "urutan": 118
+  },
+  {
+    "id": "struktural_119",
+    "nama": "Kepala Seksi Pelayanan Penunjang Medik",
+    "aktif": true,
+    "urutan": 119
+  },
+  {
+    "id": "struktural_120",
+    "nama": "Kepala Seksi Pembangunan",
+    "aktif": true,
+    "urutan": 120
+  },
+  {
+    "id": "struktural_121",
+    "nama": "Kepala Seksi Pemberdayaan Masyarakat",
+    "aktif": true,
+    "urutan": 121
+  },
+  {
+    "id": "struktural_122",
+    "nama": "Kepala Seksi Pemberdayaan Masyarakat dan Pembangunan",
+    "aktif": true,
+    "urutan": 122
+  },
+  {
+    "id": "struktural_123",
+    "nama": "Kepala Seksi Pemerintahan",
+    "aktif": true,
+    "urutan": 123
+  },
+  {
+    "id": "struktural_124",
+    "nama": "Kepala Seksi Pemerintahan, Ketentraman, dan Ketertiban Umum",
+    "aktif": true,
+    "urutan": 124
+  },
+  {
+    "id": "struktural_125",
+    "nama": "Kepala Seksi Perbekalan dan Pemeliharaan Sarana Prasarana Non Medik",
+    "aktif": true,
+    "urutan": 125
+  },
+  {
+    "id": "struktural_126",
+    "nama": "Kepala Sub Bagian Kasubag Hukum, Humas, dan Organisasi",
+    "aktif": true,
+    "urutan": 126
+  },
+  {
+    "id": "struktural_127",
+    "nama": "Kepala Sub Bagian Keuangan",
+    "aktif": true,
+    "urutan": 127
+  },
+  {
+    "id": "struktural_128",
+    "nama": "Kepala Sub Bagian Perencanaan dan Keuangan",
+    "aktif": true,
+    "urutan": 128
+  },
+  {
+    "id": "struktural_129",
+    "nama": "Kepala Sub Bagian Perencanaan dan Pelaporan",
+    "aktif": true,
+    "urutan": 129
+  },
+  {
+    "id": "struktural_130",
+    "nama": "Kepala Sub Bagian Program Anggaran dan Keuangan",
+    "aktif": true,
+    "urutan": 130
+  },
+  {
+    "id": "struktural_131",
+    "nama": "Kepala Sub Bagian Tata Usaha",
+    "aktif": true,
+    "urutan": 131
+  },
+  {
+    "id": "struktural_132",
+    "nama": "Kepala Sub Bagian Umum dan Kepegawaian",
+    "aktif": true,
+    "urutan": 132
+  }
+]

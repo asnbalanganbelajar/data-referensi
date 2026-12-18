@@ -1,0 +1,464 @@
+[
+  {
+    "id": "jf_001",
+    "nama": "Administrator Kesehatan",
+    "aktif": true,
+    "urutan": 1
+  },
+  {
+    "id": "jf_002",
+    "nama": "Analis Akuakultur",
+    "aktif": true,
+    "urutan": 2
+  },
+  {
+    "id": "jf_003",
+    "nama": "Analis Hukum",
+    "aktif": true,
+    "urutan": 3
+  },
+  {
+    "id": "jf_004",
+    "nama": "Analis Kebijakan",
+    "aktif": true,
+    "urutan": 4
+  },
+  {
+    "id": "jf_005",
+    "nama": "Analis Ketahanan Pangan",
+    "aktif": true,
+    "urutan": 5
+  },
+  {
+    "id": "jf_006",
+    "nama": "Analis Keuangan Pusat dan Daerah",
+    "aktif": true,
+    "urutan": 6
+  },
+  {
+    "id": "jf_007",
+    "nama": "Analis Pasar Hasil Pertanian",
+    "aktif": true,
+    "urutan": 7
+  },
+  {
+    "id": "jf_008",
+    "nama": "Analis Perdagangan",
+    "aktif": true,
+    "urutan": 8
+  },
+  {
+    "id": "jf_009",
+    "nama": "Analis Sumber Daya Manusia Aparatur",
+    "aktif": true,
+    "urutan": 9
+  },
+  {
+    "id": "jf_010",
+    "nama": "Apoteker",
+    "aktif": true,
+    "urutan": 10
+  },
+  {
+    "id": "jf_011",
+    "nama": "Arsiparis",
+    "aktif": true,
+    "urutan": 11
+  },
+  {
+    "id": "jf_012",
+    "nama": "Asisten Apoteker",
+    "aktif": true,
+    "urutan": 12
+  },
+  {
+    "id": "jf_013",
+    "nama": "Auditor",
+    "aktif": true,
+    "urutan": 13
+  },
+  {
+    "id": "jf_014",
+    "nama": "Bidan",
+    "aktif": true,
+    "urutan": 14
+  },
+  {
+    "id": "jf_015",
+    "nama": "Dokter",
+    "aktif": true,
+    "urutan": 15
+  },
+  {
+    "id": "jf_016",
+    "nama": "Dokter Gigi",
+    "aktif": true,
+    "urutan": 16
+  },
+  {
+    "id": "jf_017",
+    "nama": "Epidemiolog Kesehatan",
+    "aktif": true,
+    "urutan": 17
+  },
+  {
+    "id": "jf_018",
+    "nama": "Fisioterapis",
+    "aktif": true,
+    "urutan": 18
+  },
+  {
+    "id": "jf_019",
+    "nama": "Guru",
+    "aktif": true,
+    "urutan": 19
+  },
+  {
+    "id": "jf_020",
+    "nama": "Instruktur",
+    "aktif": true,
+    "urutan": 20
+  },
+  {
+    "id": "jf_021",
+    "nama": "Mediator Hubungan Industrial",
+    "aktif": true,
+    "urutan": 21
+  },
+  {
+    "id": "jf_022",
+    "nama": "Medik Veteriner",
+    "aktif": true,
+    "urutan": 22
+  },
+  {
+    "id": "jf_023",
+    "nama": "Nutrisionis",
+    "aktif": true,
+    "urutan": 23
+  },
+  {
+    "id": "jf_024",
+    "nama": "Pamong Belajar",
+    "aktif": true,
+    "urutan": 24
+  },
+  {
+    "id": "jf_025",
+    "nama": "Pamong Budaya",
+    "aktif": true,
+    "urutan": 25
+  },
+  {
+    "id": "jf_026",
+    "nama": "Paramedik Veteriner",
+    "aktif": true,
+    "urutan": 26
+  },
+  {
+    "id": "jf_027",
+    "nama": "Pekerja Sosial",
+    "aktif": true,
+    "urutan": 27
+  },
+  {
+    "id": "jf_028",
+    "nama": "Pembina Jasa Konstruksi",
+    "aktif": true,
+    "urutan": 28
+  },
+  {
+    "id": "jf_029",
+    "nama": "Penata Anastesi",
+    "aktif": true,
+    "urutan": 29
+  },
+  {
+    "id": "jf_030",
+    "nama": "Penata Kelola Bangunan Gedung dan Kawasan Permukiman",
+    "aktif": true,
+    "urutan": 30
+  },
+  {
+    "id": "jf_031",
+    "nama": "Penata Kelola Jalan dan Jembatan",
+    "aktif": true,
+    "urutan": 31
+  },
+  {
+    "id": "jf_032",
+    "nama": "Penata Kelola Penyehatan Lingkungan",
+    "aktif": true,
+    "urutan": 32
+  },
+  {
+    "id": "jf_033",
+    "nama": "Penata Kependudukan dan Keluarga Berencana",
+    "aktif": true,
+    "urutan": 33
+  },
+  {
+    "id": "jf_034",
+    "nama": "Penata Perizinan",
+    "aktif": true,
+    "urutan": 34
+  },
+  {
+    "id": "jf_035",
+    "nama": "Penata Pertanahan",
+    "aktif": true,
+    "urutan": 35
+  },
+  {
+    "id": "jf_036",
+    "nama": "Penata Ruang",
+    "aktif": true,
+    "urutan": 36
+  },
+  {
+    "id": "jf_037",
+    "nama": "Peneliti",
+    "aktif": true,
+    "urutan": 37
+  },
+  {
+    "id": "jf_038",
+    "nama": "Penera",
+    "aktif": true,
+    "urutan": 38
+  },
+  {
+    "id": "jf_039",
+    "nama": "Pengantar Kerja",
+    "aktif": true,
+    "urutan": 39
+  },
+  {
+    "id": "jf_040",
+    "nama": "Pengawas Alat dan Mesin Pertanian",
+    "aktif": true,
+    "urutan": 40
+  },
+  {
+    "id": "jf_041",
+    "nama": "Pengawas Benih Tanaman",
+    "aktif": true,
+    "urutan": 41
+  },
+  {
+    "id": "jf_042",
+    "nama": "Pengawas Bibit Ternak",
+    "aktif": true,
+    "urutan": 42
+  },
+  {
+    "id": "jf_043",
+    "nama": "Pengawas Kemetrologian",
+    "aktif": true,
+    "urutan": 43
+  },
+  {
+    "id": "jf_044",
+    "nama": "Pengawas Koperasi",
+    "aktif": true,
+    "urutan": 44
+  },
+  {
+    "id": "jf_045",
+    "nama": "Pengawas Lingkungan Hidup",
+    "aktif": true,
+    "urutan": 45
+  },
+  {
+    "id": "jf_046",
+    "nama": "Pengawas Mutu Hasil Pertanian",
+    "aktif": true,
+    "urutan": 46
+  },
+  {
+    "id": "jf_047",
+    "nama": "Pengawas Penyelenggaraan Urusan Pemerintahan Daerah",
+    "aktif": true,
+    "urutan": 47
+  },
+  {
+    "id": "jf_048",
+    "nama": "Pengawas Perikanan",
+    "aktif": true,
+    "urutan": 48
+  },
+  {
+    "id": "jf_049",
+    "nama": "Pengawas Sekolah",
+    "aktif": true,
+    "urutan": 49
+  },
+  {
+    "id": "jf_050",
+    "nama": "Pengelola Pengadaan Barangjasa",
+    "aktif": true,
+    "urutan": 50
+  },
+  {
+    "id": "jf_051",
+    "nama": "Pengelola Sumber Daya Air",
+    "aktif": true,
+    "urutan": 51
+  },
+  {
+    "id": "jf_052",
+    "nama": "Pengembang Kewirausahaan",
+    "aktif": true,
+    "urutan": 52
+  },
+  {
+    "id": "jf_053",
+    "nama": "Pengendali Dampak Lingkungan",
+    "aktif": true,
+    "urutan": 53
+  },
+  {
+    "id": "jf_054",
+    "nama": "Penggerak Swadaya Masyarakat",
+    "aktif": true,
+    "urutan": 54
+  },
+  {
+    "id": "jf_055",
+    "nama": "Penguji Kendaraan Bermotor",
+    "aktif": true,
+    "urutan": 55
+  },
+  {
+    "id": "jf_056",
+    "nama": "Penilik",
+    "aktif": true,
+    "urutan": 56
+  },
+  {
+    "id": "jf_057",
+    "nama": "Penyuluh Perindustrian dan Perdagangan",
+    "aktif": true,
+    "urutan": 57
+  },
+  {
+    "id": "jf_058",
+    "nama": "Penyuluh Pertanian",
+    "aktif": true,
+    "urutan": 58
+  },
+  {
+    "id": "jf_059",
+    "nama": "Penyuluh Sosial",
+    "aktif": true,
+    "urutan": 59
+  },
+  {
+    "id": "jf_060",
+    "nama": "Perancang Peraturan Perundang-Undangan",
+    "aktif": true,
+    "urutan": 60
+  },
+  {
+    "id": "jf_061",
+    "nama": "Perawat",
+    "aktif": true,
+    "urutan": 61
+  },
+  {
+    "id": "jf_062",
+    "nama": "Perekam Medis",
+    "aktif": true,
+    "urutan": 62
+  },
+  {
+    "id": "jf_063",
+    "nama": "Perencana",
+    "aktif": true,
+    "urutan": 63
+  },
+  {
+    "id": "jf_064",
+    "nama": "Polisi Pamong Praja",
+    "aktif": true,
+    "urutan": 64
+  },
+  {
+    "id": "jf_065",
+    "nama": "Pranata Hubungan Masyarakat",
+    "aktif": true,
+    "urutan": 65
+  },
+  {
+    "id": "jf_066",
+    "nama": "Pranata Komputer",
+    "aktif": true,
+    "urutan": 66
+  },
+  {
+    "id": "jf_067",
+    "nama": "Pranata Laboratorium Kesehatan",
+    "aktif": true,
+    "urutan": 67
+  },
+  {
+    "id": "jf_068",
+    "nama": "Pustakawan",
+    "aktif": true,
+    "urutan": 68
+  },
+  {
+    "id": "jf_069",
+    "nama": "Radiografer",
+    "aktif": true,
+    "urutan": 69
+  },
+  {
+    "id": "jf_070",
+    "nama": "Refraksionis Optisien",
+    "aktif": true,
+    "urutan": 70
+  },
+  {
+    "id": "jf_071",
+    "nama": "Sandiman",
+    "aktif": true,
+    "urutan": 71
+  },
+  {
+    "id": "jf_072",
+    "nama": "Statistisi",
+    "aktif": true,
+    "urutan": 72
+  },
+  {
+    "id": "jf_073",
+    "nama": "Surveyor Pemetaan",
+    "aktif": true,
+    "urutan": 73
+  },
+  {
+    "id": "jf_074",
+    "nama": "Teknisi Elektromedis",
+    "aktif": true,
+    "urutan": 74
+  },
+  {
+    "id": "jf_075",
+    "nama": "Tenaga Promosi Kesehatan dan Ilmu Perilaku",
+    "aktif": true,
+    "urutan": 75
+  },
+  {
+    "id": "jf_076",
+    "nama": "Tenaga Sanitasi Lingkungan",
+    "aktif": true,
+    "urutan": 76
+  },
+  {
+    "id": "jf_077",
+    "nama": "Terapis Gigi dan Mulut",
+    "aktif": true,
+    "urutan": 77
+  }
+]

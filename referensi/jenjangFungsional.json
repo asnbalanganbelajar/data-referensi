@@ -1,0 +1,56 @@
+[
+  {
+    "id": "jenjang_jf_01",
+    "nama": "Calon",
+    "aktif": true,
+    "urutan": 1
+  },
+  {
+    "id": "jenjang_jf_02",
+    "nama": "Pemula",
+    "aktif": true,
+    "urutan": 2
+  },
+  {
+    "id": "jenjang_jf_03",
+    "nama": "Pelaksana",
+    "aktif": true,
+    "urutan": 3
+  },
+  {
+    "id": "jenjang_jf_04",
+    "nama": "Mahir",
+    "aktif": true,
+    "urutan": 4
+  },
+  {
+    "id": "jenjang_jf_05",
+    "nama": "Penyelia",
+    "aktif": true,
+    "urutan": 5
+  },
+  {
+    "id": "jenjang_jf_06",
+    "nama": "Ahli Pertama",
+    "aktif": true,
+    "urutan": 6
+  },
+  {
+    "id": "jenjang_jf_07",
+    "nama": "Ahli Muda",
+    "aktif": true,
+    "urutan": 7
+  },
+  {
+    "id": "jenjang_jf_08",
+    "nama": "Ahli Madya",
+    "aktif": true,
+    "urutan": 8
+  },
+  {
+    "id": "jenjang_jf_09",
+    "nama": "Ahli Utama",
+    "aktif": true,
+    "urutan": 9
+  }
+]

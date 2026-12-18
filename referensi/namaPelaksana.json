@@ -1,0 +1,140 @@
+[
+  {
+    "id": "pelaksana_01",
+    "nama": "Operator Alat Berat",
+    "aktif": true,
+    "urutan": 1
+  },
+  {
+    "id": "pelaksana_02",
+    "nama": "Operator Laboratorium",
+    "aktif": true,
+    "urutan": 2
+  },
+  {
+    "id": "pelaksana_03",
+    "nama": "Operator Layanan Operasional",
+    "aktif": true,
+    "urutan": 3
+  },
+  {
+    "id": "pelaksana_04",
+    "nama": "Penata Kelola Hukum dan Perundang-Undangan",
+    "aktif": true,
+    "urutan": 4
+  },
+  {
+    "id": "pelaksana_05",
+    "nama": "Penata Kelola Kelautan dan Perikanan",
+    "aktif": true,
+    "urutan": 5
+  },
+  {
+    "id": "pelaksana_06",
+    "nama": "Penata Kelola Obat dan Makanan",
+    "aktif": true,
+    "urutan": 6
+  },
+  {
+    "id": "pelaksana_07",
+    "nama": "Penata Kelola Pemberdayaan Perempuan dan Perlindungan Anak",
+    "aktif": true,
+    "urutan": 7
+  },
+  {
+    "id": "pelaksana_08",
+    "nama": "Penata Kelola Pemerintahan",
+    "aktif": true,
+    "urutan": 8
+  },
+  {
+    "id": "pelaksana_09",
+    "nama": "Penata Kelola Sistem dan Teknologi Informasi",
+    "aktif": true,
+    "urutan": 9
+  },
+  {
+    "id": "pelaksana_10",
+    "nama": "Penata Keprotokolan",
+    "aktif": true,
+    "urutan": 10
+  },
+  {
+    "id": "pelaksana_11",
+    "nama": "Penata Layanan Operasional",
+    "aktif": true,
+    "urutan": 11
+  },
+  {
+    "id": "pelaksana_12",
+    "nama": "Penelaah Teknis Kebijakan",
+    "aktif": true,
+    "urutan": 12
+  },
+  {
+    "id": "pelaksana_13",
+    "nama": "Pengadministrasi Perkantoran",
+    "aktif": true,
+    "urutan": 13
+  },
+  {
+    "id": "pelaksana_14",
+    "nama": "Pengawas Transportasi",
+    "aktif": true,
+    "urutan": 14
+  },
+  {
+    "id": "pelaksana_15",
+    "nama": "Pengelola Data dan Informasi",
+    "aktif": true,
+    "urutan": 15
+  },
+  {
+    "id": "pelaksana_16",
+    "nama": "Pengelola Keprotokolan",
+    "aktif": true,
+    "urutan": 16
+  },
+  {
+    "id": "pelaksana_17",
+    "nama": "Pengelola Ketentraman dan Ketertiban Umum",
+    "aktif": true,
+    "urutan": 17
+  },
+  {
+    "id": "pelaksana_18",
+    "nama": "Pengelola Layanan Kesehatan",
+    "aktif": true,
+    "urutan": 18
+  },
+  {
+    "id": "pelaksana_19",
+    "nama": "Pengelola Layanan Operasional",
+    "aktif": true,
+    "urutan": 19
+  },
+  {
+    "id": "pelaksana_20",
+    "nama": "Pengelola Pemberdayaan Perempuan dan Perlindungan Anak",
+    "aktif": true,
+    "urutan": 20
+  },
+  {
+    "id": "pelaksana_21",
+    "nama": "Pengelola Umum Operasional",
+    "aktif": true,
+    "urutan": 21
+  },
+  {
+    "id": "pelaksana_22",
+    "nama": "Pengolah Data dan Informasi",
+    "aktif": true,
+    "urutan": 22
+  },
+  {
+    "id": "pelaksana_23",
+    "nama": "Pranata Ketentraman dan Ketertiban Umum",
+    "aktif": true,
+    "urutan": 23
+  }
+]

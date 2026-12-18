@@ -1,0 +1,121 @@
+[
+  {
+    "id": "gol_01",
+    "golongan_ruang": "I/a",
+    "pangkat": "Juru Muda",
+    "aktif": true,
+    "urutan": 1
+  },
+  {
+    "id": "gol_02",
+    "golongan_ruang": "I/b",
+    "pangkat": "Juru Muda Tk. I",
+    "aktif": true,
+    "urutan": 2
+  },
+  {
+    "id": "gol_03",
+    "golongan_ruang": "I/c",
+    "pangkat": "Juru",
+    "aktif": true,
+    "urutan": 3
+  },
+  {
+    "id": "gol_04",
+    "golongan_ruang": "I/d",
+    "pangkat": "Juru Tk. I",
+    "aktif": true,
+    "urutan": 4
+  },
+  {
+    "id": "gol_05",
+    "golongan_ruang": "II/a",
+    "pangkat": "Pengatur Muda",
+    "aktif": true,
+    "urutan": 5
+  },
+  {
+    "id": "gol_06",
+    "golongan_ruang": "II/b",
+    "pangkat": "Pengatur Muda Tk. I",
+    "aktif": true,
+    "urutan": 6
+  },
+  {
+    "id": "gol_07",
+    "golongan_ruang": "II/c",
+    "pangkat": "Pengatur",
+    "aktif": true,
+    "urutan": 7
+  },
+  {
+    "id": "gol_08",
+    "golongan_ruang": "II/d",
+    "pangkat": "Pengatur Tk. I",
+    "aktif": true,
+    "urutan": 8
+  },
+  {
+    "id": "gol_09",
+    "golongan_ruang": "III/a",
+    "pangkat": "Penata Muda",
+    "aktif": true,
+    "urutan": 9
+  },
+  {
+    "id": "gol_10",
+    "golongan_ruang": "III/b",
+    "pangkat": "Penata Muda Tk. I",
+    "aktif": true,
+    "urutan": 10
+  },
+  {
+    "id": "gol_11",
+    "golongan_ruang": "III/c",
+    "pangkat": "Penata",
+    "aktif": true,
+    "urutan": 11
+  },
+  {
+    "id": "gol_12",
+    "golongan_ruang": "III/d",
+    "pangkat": "Penata Tk. I",
+    "aktif": true,
+    "urutan": 12
+  },
+  {
+    "id": "gol_13",
+    "golongan_ruang": "IV/a",
+    "pangkat": "Pembina",
+    "aktif": true,
+    "urutan": 13
+  },
+  {
+    "id": "gol_14",
+    "golongan_ruang": "IV/b",
+    "pangkat": "Pembina Tk. I",
+    "aktif": true,
+    "urutan": 14
+  },
+  {
+    "id": "gol_15",
+    "golongan_ruang": "IV/c",
+    "pangkat": "Pembina Utama Muda",
+    "aktif": true,
+    "urutan": 15
+  },
+  {
+    "id": "gol_16",
+    "golongan_ruang": "IV/d",
+    "pangkat": "Pembina Utama Madya",
+    "aktif": true,
+    "urutan": 16
+  },
+  {
+    "id": "gol_17",
+    "golongan_ruang": "IV/e",
+    "pangkat": "Pembina Utama",
+    "aktif": true,
+    "urutan": 17
+  }
+]

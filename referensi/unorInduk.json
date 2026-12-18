@@ -1,0 +1,233 @@
+[
+  {
+    "id": "unor_001",
+    "nama": "Sekretariat Daerah",
+    "singkatan": "SEKRETARIAT DAERAH",
+    "aktif": true,
+    "urutan": 1
+  },
+  {
+    "id": "unor_002",
+    "nama": "Sekretariat DPRD",
+    "singkatan": "SEKRETARIAT DPRD",
+    "aktif": true,
+    "urutan": 2
+  },
+  {
+    "id": "unor_003",
+    "nama": "Inspektorat Daerah",
+    "singkatan": "INSPEKTORAT",
+    "aktif": true,
+    "urutan": 3
+  },
+  {
+    "id": "unor_004",
+    "nama": "Satuan Polisi Pamong Praja",
+    "singkatan": "SATPOLPP",
+    "aktif": true,
+    "urutan": 4
+  },
+  {
+    "id": "unor_005",
+    "nama": "Dinas Kepemudaan, Olahraga, dan Pariwisata",
+    "singkatan": "DISPORAPAR",
+    "aktif": true,
+    "urutan": 5
+  },
+  {
+    "id": "unor_006",
+    "nama": "Dinas Kependudukan dan Pencatatan Sipil",
+    "singkatan": "DISDUKCAPIL",
+    "aktif": true,
+    "urutan": 6
+  },
+  {
+    "id": "unor_007",
+    "nama": "Dinas Kesehatan",
+    "singkatan": "DINAS KESEHATAN",
+    "aktif": true,
+    "urutan": 7
+  },
+  {
+    "id": "unor_008",
+    "nama": "Dinas Ketahanan Pangan, Pertanian, dan Perikanan",
+    "singkatan": "DKPPP",
+    "aktif": true,
+    "urutan": 8
+  },
+  {
+    "id": "unor_009",
+    "nama": "Dinas Komunikasi, Informatika, Statistik, dan Persandian",
+    "singkatan": "DISKOMINFOSAN",
+    "aktif": true,
+    "urutan": 9
+  },
+  {
+    "id": "unor_010",
+    "nama": "Dinas Koperasi, Usaha Kecil dan Menengah, dan Tenaga Kerja",
+    "singkatan": "DKUKMTK",
+    "aktif": true,
+    "urutan": 10
+  },
+  {
+    "id": "unor_011",
+    "nama": "Dinas Pekerjaan Umum, Penataan Ruang, Perumahan Rakyat, dan Kawasan Permukiman",
+    "singkatan": "DPUPRPERKIM",
+    "aktif": true,
+    "urutan": 11
+  },
+  {
+    "id": "unor_012",
+    "nama": "Dinas Pemberdayaan Perempuan dan Perlindungan Anak, Pengendalian Penduduk dan Keluarga Berencana, serta Pemberdayaan Masyarakat dan Desa",
+    "singkatan": "DPPPAPPKBPMD",
+    "aktif": true,
+    "urutan": 12
+  },
+  {
+    "id": "unor_013",
+    "nama": "Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu",
+    "singkatan": "DPMPTSP",
+    "aktif": true,
+    "urutan": 13
+  },
+  {
+    "id": "unor_014",
+    "nama": "Dinas Pendidikan dan Kebudayaan",
+    "singkatan": "DISDIKBUD",
+    "aktif": true,
+    "urutan": 14
+  },
+  {
+    "id": "unor_015",
+    "nama": "Dinas Perhubungan",
+    "singkatan": "DINAS PERHUBUNGAN",
+    "aktif": true,
+    "urutan": 15
+  },
+  {
+    "id": "unor_016",
+    "nama": "Dinas Perindustrian dan Perdagangan",
+    "singkatan": "DISPERINDAG",
+    "aktif": true,
+    "urutan": 16
+  },
+  {
+    "id": "unor_017",
+    "nama": "Dinas Perpustakaan dan Kearsipan",
+    "singkatan": "DISPERSIP",
+    "aktif": true,
+    "urutan": 17
+  },
+  {
+    "id": "unor_018",
+    "nama": "Dinas Pertanahan dan Lingkungan Hidup",
+    "singkatan": "DPLH",
+    "aktif": true,
+    "urutan": 18
+  },
+  {
+    "id": "unor_019",
+    "nama": "Dinas Sosial",
+    "singkatan": "DINAS SOSIAL",
+    "aktif": true,
+    "urutan": 19
+  },
+  {
+    "id": "unor_020",
+    "nama": "Badan Kepegawaian dan Pengembangan Sumber Daya Manusia",
+    "singkatan": "BKPSDM",
+    "aktif": true,
+    "urutan": 20
+  },
+  {
+    "id": "unor_021",
+    "nama": "Badan Kesatuan Bangsa dan Politik",
+    "singkatan": "BAKESBANGPOL",
+    "aktif": true,
+    "urutan": 21
+  },
+  {
+    "id": "unor_022",
+    "nama": "Badan Penanggulangan Bencana Daerah",
+    "singkatan": "BPBD",
+    "aktif": true,
+    "urutan": 22
+  },
+  {
+    "id": "unor_023",
+    "nama": "Badan Pengelolaan Keuangan, Pendapatan, dan Aset Daerah",
+    "singkatan": "BPKPAD",
+    "aktif": true,
+    "urutan": 23
+  },
+  {
+    "id": "unor_024",
+    "nama": "Badan Perencanaan Pembangunan, Riset, dan Inovasi Daerah",
+    "singkatan": "BAPPERIDA",
+    "aktif": true,
+    "urutan": 24
+  },
+  {
+    "id": "unor_025",
+    "nama": "Rumah Sakit Umum Daerah Datu Kandang Haji",
+    "singkatan": "RSDKH",
+    "aktif": true,
+    "urutan": 25
+  },
+  {
+    "id": "unor_026",
+    "nama": "Kecamatan Awayan",
+    "singkatan": "KEC. AWAYAN",
+    "aktif": true,
+    "urutan": 26
+  },
+  {
+    "id": "unor_027",
+    "nama": "Kecamatan Batumandi",
+    "singkatan": "KEC. BATUMANDI",
+    "aktif": true,
+    "urutan": 27
+  },
+  {
+    "id": "unor_028",
+    "nama": "Kecamatan Halong",
+    "singkatan": "KEC. HALONG",
+    "aktif": true,
+    "urutan": 28
+  },
+  {
+    "id": "unor_029",
+    "nama": "Kecamatan Juai",
+    "singkatan": "KEC. JUAI",
+    "aktif": true,
+    "urutan": 29
+  },
+  {
+    "id": "unor_030",
+    "nama": "Kecamatan Lampihong",
+    "singkatan": "KEC. LAMPIHONG",
+    "aktif": true,
+    "urutan": 30
+  },
+  {
+    "id": "unor_031",
+    "nama": "Kecamatan Paringin",
+    "singkatan": "KEC. PARINGIN",
+    "aktif": true,
+    "urutan": 31
+  },
+  {
+    "id": "unor_032",
+    "nama": "Kecamatan Paringin Selatan",
+    "singkatan": "KEC. PARINGIN SELATAN",
+    "aktif": true,
+    "urutan": 32
+  },
+  {
+    "id": "unor_033",
+    "nama": "Kecamatan Tebing Tinggi",
+    "singkatan": "KEC. TEBING TINGGI",
+    "aktif": true,
+    "urutan": 33
+  }
+]
