@@ -1,0 +1,224 @@
+[
+  {
+    "id": "jenis_001",
+    "jenis": "Berita Acara",
+    "aktif": true,
+    "urutan": 1
+  },
+  {
+    "id": "jenis_002",
+    "jenis": "Lainnya",
+    "aktif": true,
+    "urutan": 2
+  },
+  {
+    "id": "jenis_003",
+    "jenis": "Nota Usul",
+    "aktif": true,
+    "urutan": 3
+  },
+  {
+    "id": "jenis_004",
+    "jenis": "Penetapan Angka Kredit",
+    "aktif": true,
+    "urutan": 4
+  },
+  {
+    "id": "jenis_005",
+    "jenis": "Piagam Penghargaan",
+    "aktif": true,
+    "urutan": 5
+  },
+  {
+    "id": "jenis_006",
+    "jenis": "Sertifikat",
+    "aktif": true,
+    "urutan": 6
+  },
+  {
+    "id": "jenis_007",
+    "jenis": "SOP",
+    "aktif": true,
+    "urutan": 7
+  },
+  {
+    "id": "jenis_008",
+    "jenis": "Surat Biasa",
+    "aktif": true,
+    "urutan": 8
+  },
+  {
+    "id": "jenis_009",
+    "jenis": "Surat Edaran",
+    "aktif": true,
+    "urutan": 9
+  },
+  {
+    "id": "jenis_010",
+    "jenis": "Surat Himbauan",
+    "aktif": true,
+    "urutan": 10
+  },
+  {
+    "id": "jenis_011",
+    "jenis": "Surat Keterangan",
+    "aktif": true,
+    "urutan": 11
+  },
+  {
+    "id": "jenis_012",
+    "jenis": "Surat Konfirmasi",
+    "aktif": true,
+    "urutan": 12
+  },
+  {
+    "id": "jenis_013",
+    "jenis": "Surat Kuasa",
+    "aktif": true,
+    "urutan": 13
+  },
+  {
+    "id": "jenis_014",
+    "jenis": "Surat Mutasi",
+    "aktif": true,
+    "urutan": 14
+  },
+  {
+    "id": "jenis_015",
+    "jenis": "Surat Pemanggilan",
+    "aktif": true,
+    "urutan": 15
+  },
+  {
+    "id": "jenis_016",
+    "jenis": "Surat Pembatalan",
+    "aktif": true,
+    "urutan": 16
+  },
+  {
+    "id": "jenis_017",
+    "jenis": "Surat Pembebasan",
+    "aktif": true,
+    "urutan": 17
+  },
+  {
+    "id": "jenis_018",
+    "jenis": "Surat Pemberhentian",
+    "aktif": true,
+    "urutan": 18
+  },
+  {
+    "id": "jenis_019",
+    "jenis": "Surat Pemberitahuan",
+    "aktif": true,
+    "urutan": 19
+  },
+  {
+    "id": "jenis_020",
+    "jenis": "Surat Penawaran",
+    "aktif": true,
+    "urutan": 20
+  },
+  {
+    "id": "jenis_021",
+    "jenis": "Surat Penetapan",
+    "aktif": true,
+    "urutan": 21
+  },
+  {
+    "id": "jenis_022",
+    "jenis": "Surat Pengantar",
+    "aktif": true,
+    "urutan": 22
+  },
+  {
+    "id": "jenis_023",
+    "jenis": "Surat Penjatuhan Sanksi",
+    "aktif": true,
+    "urutan": 23
+  },
+  {
+    "id": "jenis_024",
+    "jenis": "Surat Penundaan",
+    "aktif": true,
+    "urutan": 24
+  },
+  {
+    "id": "jenis_025",
+    "jenis": "Surat Penunjukan",
+    "aktif": true,
+    "urutan": 25
+  },
+  {
+    "id": "jenis_026",
+    "jenis": "Surat Peringatan",
+    "aktif": true,
+    "urutan": 26
+  },
+  {
+    "id": "jenis_027",
+    "jenis": "Surat Permintaan",
+    "aktif": true,
+    "urutan": 27
+  },
+  {
+    "id": "jenis_028",
+    "jenis": "Surat Permohonan",
+    "aktif": true,
+    "urutan": 28
+  },
+  {
+    "id": "jenis_029",
+    "jenis": "Surat Pernyataan",
+    "aktif": true,
+    "urutan": 29
+  },
+  {
+    "id": "jenis_030",
+    "jenis": "Surat Persetujuan",
+    "aktif": true,
+    "urutan": 30
+  },
+  {
+    "id": "jenis_031",
+    "jenis": "Surat Rekomendasi",
+    "aktif": true,
+    "urutan": 31
+  },
+  {
+    "id": "jenis_032",
+    "jenis": "Surat Tanggapan/Jawaban",
+    "aktif": true,
+    "urutan": 32
+  },
+  {
+    "id": "jenis_033",
+    "jenis": "Surat Teguran",
+    "aktif": true,
+    "urutan": 33
+  },
+  {
+    "id": "jenis_034",
+    "jenis": "Surat Tugas/Penugasan/Perintah Tugas",
+    "aktif": true,
+    "urutan": 34
+  },
+  {
+    "id": "jenis_035",
+    "jenis": "Surat Undangan",
+    "aktif": true,
+    "urutan": 35
+  },
+  {
+    "id": "jenis_036",
+    "jenis": "Surat Usul/Pengusulan",
+    "aktif": true,
+    "urutan": 36
+  },
+  {
+    "id": "jenis_037",
+    "jenis": "Telaahan Staf",
+    "aktif": true,
+    "urutan": 37
+  }
+]
